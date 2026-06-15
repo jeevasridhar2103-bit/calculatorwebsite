@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Modern Pro Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="calculator-card">
+        <header class="screen">
+            <div id="expression" class="expression-layer" aria-live="polite"></div>
+            <div id="current-val" class="value-layer">0</div>
+        </header>
+
+        <section class="keypad">
+            <button class="btn functional" onclick="clearAll()">C</button>
+            <button class="btn functional" onclick="handleBackspace()">⌫</button>
+            <button class="btn functional" onclick="handlePercentage()">%</button>
+            <button class="btn operator" onclick="handleOperator('/')">÷</button>
+
+            <button class="btn digit" onclick="handleDigit('7')">7</button>
+            <button class="btn digit" onclick="handleDigit('8')">8</button>
+            <button class="btn digit" onclick="handleDigit('9')">9</button>
+            <button class="btn operator" onclick="handleOperator('*')">×</button>
+
+            <button class="btn digit" onclick="handleDigit('4')">4</button>
+            <button class="btn digit" onclick="handleDigit('5')">5</button>
+            <button class="btn digit" onclick="handleDigit('6')">6</button>
+            <button class="btn operator" onclick="handleOperator('-')">−</button>
+
+            <button class="btn digit" onclick="handleDigit('1')">1</button>
+            <button class="btn digit" onclick="handleDigit('2')">2</button>
+            <button class="btn digit" onclick="handleDigit('3')">3</button>
+            <button class="btn operator" onclick="handleOperator('+')">+</button>
+
+            <button class="btn functional" onclick="toggleSign()">±</button>
+            <button class="btn digit" onclick="handleDigit('0')">0</button>
+            <button class="btn digit" onclick="handleDecimal('.')">.</button>
+            <button class="btn equals" onclick="evaluateExpression()">=</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
